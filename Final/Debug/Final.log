@@ -1,0 +1,3 @@
+﻿  Assembling main.asm...
+C:\Irvine\SmallWin.inc(11): warning A4011: multiple .MODEL directives found : .MODEL ignored
+  Final.vcxproj -> C:\Users\User\source\repos\組合語言\期末專題\Debug\Final.exe
